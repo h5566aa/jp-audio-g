@@ -13,7 +13,7 @@ details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:
 <ul><li data-i="1" class="n"><div><p lang="ja"><ruby>兄<rt>あに</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>電話<rt>でんわ</rt></ruby>で<ruby>友<rt>とも</rt></ruby>だちと<ruby>話<rt>はな</rt></ruby>しています。</p><p class="zh">哥哥現在正在跟朋友講電話。</p></div></li><li data-i="2" class="n"><div><p lang="ja"><ruby>姉<rt>あね</rt></ruby>は<ruby>毎週<rt>まいしゅう</rt></ruby><ruby>土曜日<rt>どようび</rt></ruby>、<ruby>本屋<rt>ほんや</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いています。</p><p class="zh">姊姊每個星期六都在書店上班。</p></div></li><li data-i="3" class="n"><div><p lang="ja"><ruby>弟<rt>おとうと</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、シャワーを<ruby>浴<rt>あ</rt></ruby>びています。</p></div></li></ul>
 <small>合成語音：AivisSpeech morioki　g23-2</small>
 <div class="bar"><div><input id="r" type="range" min="0" max="1000" value="0" aria-label="播放位置"><div class="k"><button id="b">上一句</button><button id="p">播放</button><button id="o" aria-pressed="false">重複這句</button><button id="x" aria-pressed="false">慢速 0.8</button></div></div></div>
-<audio id="a" preload="metadata" src="g23-2.mp3"></audio><script>const T=[[1,0.4,4.21],[2,8.02,11.98],[3,15.94,18.72]];
+<audio id="a" preload="metadata" src="g23-2.mp3"></audio><script>const T=[[1,0.4,4.21],[2,8.02,11.88],[3,15.74,18.52]];
 const a=document.getElementById('a'),$=i=>document.getElementById(i),E=[...document.querySelectorAll('[data-i]')],by={};E.forEach(e=>by[e.dataset.i]=e);
 let c=0,one=false,gap=true,slow=false,last=null;
 const at=t=>{let l=0,h=T.length-1;while(l<h){const m=l+h+1>>1;t>=T[m][1]-.03?l=m:h=m-1}return l};

@@ -13,7 +13,7 @@ details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:
 <ul><li data-i="1" class="n"><div><p lang="ja"><ruby>今日<rt>きょう</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>で<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ることにします。</p><p class="zh">今天我決定在家煮晚餐。</p></div></li><li data-i="2" class="n"><div><p lang="ja"><ruby>高<rt>たか</rt></ruby>いので、<ruby>新<rt>あたら</rt></ruby>しいパソコンは<ruby>買<rt>か</rt></ruby>わないことにしました。</p><p class="zh">因為太貴，我決定不買新電腦了。</p></div></li><li data-i="3" class="n"><div><p lang="ja"><ruby>道<rt>みち</rt></ruby>が<ruby>込<rt>こ</rt></ruby>んでいるから、<ruby>歩<rt>ある</rt></ruby>いて<ruby>行<rt>い</rt></ruby>くことにしよう。</p><p class="zh">路上塞車，我們走路去吧。</p></div></li><li data-i="4" class="n"><div><p lang="ja"><ruby>早<rt>はや</rt></ruby>く<ruby>風邪<rt>かぜ</rt></ruby>を<ruby>治<rt>なお</rt></ruby>したいです。</p></div></li></ul>
 <small>合成語音：AivisSpeech morioki　g25-6</small>
 <div class="bar"><div><input id="r" type="range" min="0" max="1000" value="0" aria-label="播放位置"><div class="k"><button id="b">上一句</button><button id="p">播放</button><button id="o" aria-pressed="false">重複這句</button><button id="x" aria-pressed="false">慢速 0.8</button></div></div></div>
-<audio id="a" preload="metadata" src="g25-6.mp3"></audio><script>const T=[[1,0.4,3.65],[2,6.9,11.46],[3,16.02,19.67],[4,23.32,25.34]];
+<audio id="a" preload="metadata" src="g25-6.mp3"></audio><script>const T=[[1,0.4,3.65],[2,6.9,11.46],[3,16.02,20.25],[4,24.48,26.5]];
 const a=document.getElementById('a'),$=i=>document.getElementById(i),E=[...document.querySelectorAll('[data-i]')],by={};E.forEach(e=>by[e.dataset.i]=e);
 let c=0,one=false,gap=true,slow=false,last=null;
 const at=t=>{let l=0,h=T.length-1;while(l<h){const m=l+h+1>>1;t>=T[m][1]-.03?l=m:h=m-1}return l};
