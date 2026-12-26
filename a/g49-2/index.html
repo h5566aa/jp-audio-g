@@ -13,7 +13,7 @@ details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:
 <ul><li data-i="1" class="n"><div><p lang="ja"><ruby>昨日<rt>きのう</rt></ruby>はケーキを<ruby>食<rt>た</rt></ruby>べすぎて、おなかが<ruby>痛<rt>いた</rt></ruby>くなりました。</p><p class="zh">昨天蛋糕吃太多，肚子痛了起來。</p></div></li><li data-i="2" class="n"><div><p lang="ja">この<ruby>部屋<rt>へや</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かすぎて、<ruby>少<rt>すこ</rt></ruby>しこわいです。</p><p class="zh">這個房間太安靜，有點可怕。</p></div></li><li data-i="3" class="n"><div><p lang="ja">お<ruby>酒<rt>さけ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みすぎないでください。</p><p class="zh">請不要喝太多酒。</p></div></li><li data-i="4" class="n"><div><p lang="ja">この<ruby>靴<rt>くつ</rt></ruby>は<ruby>高<rt>たか</rt></ruby>すぎます。</p></div></li></ul>
 <small>合成語音：AivisSpeech morioki　g49-2</small>
 <div class="bar"><div><input id="r" type="range" min="0" max="1000" value="0" aria-label="播放位置"><div class="k"><button id="b">上一句</button><button id="p">播放</button><button id="o" aria-pressed="false">重複這句</button><button id="x" aria-pressed="false">慢速 0.8</button></div></div></div>
-<audio id="a" preload="metadata" src="g49-2.mp3"></audio><script>const T=[[1,0.4,4.7],[2,9.0,12.43],[3,15.86,18.16],[4,20.46,22.33]];
+<audio id="a" preload="metadata" src="g49-2.mp3"></audio><script>const T=[[1,0.4,4.69],[2,8.98,12.33],[3,15.68,18.04],[4,20.4,22.31]];
 const a=document.getElementById('a'),$=i=>document.getElementById(i),E=[...document.querySelectorAll('[data-i]')],by={};E.forEach(e=>by[e.dataset.i]=e);
 let c=0,one=false,gap=true,slow=false,last=null;
 const at=t=>{let l=0,h=T.length-1;while(l<h){const m=l+h+1>>1;t>=T[m][1]-.03?l=m:h=m-1}return l};

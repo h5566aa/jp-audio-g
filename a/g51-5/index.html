@@ -13,7 +13,7 @@ details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:
 <ul><li data-i="1" class="n"><div><p lang="ja"><ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>演奏<rt>えんそう</rt></ruby>には、<ruby>人<rt>ひと</rt></ruby>の<ruby>胸<rt>むね</rt></ruby>を<ruby>打<rt>う</rt></ruby>つものがある。</p><p class="zh">她的演奏很能打動人心。</p></div></li><li data-i="2" class="n"><div><p lang="ja"><ruby>十年<rt>じゅうねん</rt></ruby><ruby>住<rt>す</rt></ruby>んだ<ruby>家<rt>いえ</rt></ruby>を<ruby>手放<rt>てばな</rt></ruby>すのは、つらいものがある。</p><p class="zh">賣掉住了十年的房子，實在讓人難受。</p></div></li><li data-i="3" class="n"><div><p lang="ja"><ruby>歯<rt>は</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>い。</p></div></li></ul>
 <small>合成語音：AivisSpeech morioki　g51-5</small>
 <div class="bar"><div><input id="r" type="range" min="0" max="1000" value="0" aria-label="播放位置"><div class="k"><button id="b">上一句</button><button id="p">播放</button><button id="o" aria-pressed="false">重複這句</button><button id="x" aria-pressed="false">慢速 0.8</button></div></div></div>
-<audio id="a" preload="metadata" src="g51-5.mp3"></audio><script>const T=[[1,0.4,4.14],[2,7.88,11.56],[3,15.24,16.11]];
+<audio id="a" preload="metadata" src="g51-5.mp3"></audio><script>const T=[[1,0.4,4.11],[2,7.82,11.6],[3,15.38,16.28]];
 const a=document.getElementById('a'),$=i=>document.getElementById(i),E=[...document.querySelectorAll('[data-i]')],by={};E.forEach(e=>by[e.dataset.i]=e);
 let c=0,one=false,gap=true,slow=false,last=null;
 const at=t=>{let l=0,h=T.length-1;while(l<h){const m=l+h+1>>1;t>=T[m][1]-.03?l=m:h=m-1}return l};

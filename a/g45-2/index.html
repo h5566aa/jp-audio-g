@@ -13,7 +13,7 @@ details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:
 <ul><li data-i="1" class="n"><div><p lang="ja"><ruby>子<rt>こ</rt></ruby>どもらしい<ruby>元気<rt>げんき</rt></ruby>な<ruby>声<rt>こえ</rt></ruby>が<ruby>聞<rt>き</rt></ruby>こえます。</p><p class="zh">聽得到小孩子特有的、充滿活力的聲音。</p></div></li><li data-i="2" class="n"><div><p lang="ja"><ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>はあまり<ruby>暑<rt>あつ</rt></ruby>くなくて、<ruby>夏<rt>なつ</rt></ruby>らしくないです。</p><p class="zh">今年夏天不太熱，不像夏天。</p></div></li><li data-i="3" class="n"><div><p lang="ja"><ruby>手紙<rt>てがみ</rt></ruby>をくれるなんて、やさしい<ruby>林<rt>はやし</rt></ruby>さんらしいですね。</p><p class="zh">竟然寫信來，很像體貼的林先生會做的事。</p></div></li><li data-i="4" class="n"><div><p lang="ja"><ruby>四十歳<rt>よんじゅっさい</rt></ruby>の<ruby>兄<rt>あに</rt></ruby>は、すぐに<ruby>泣<rt>な</rt></ruby>くので<ruby>子<rt>こ</rt></ruby>どもっぽいです。</p></div></li></ul>
 <small>合成語音：AivisSpeech morioki　g45-2</small>
 <div class="bar"><div><input id="r" type="range" min="0" max="1000" value="0" aria-label="播放位置"><div class="k"><button id="b">上一句</button><button id="p">播放</button><button id="o" aria-pressed="false">重複這句</button><button id="x" aria-pressed="false">慢速 0.8</button></div></div></div>
-<audio id="a" preload="metadata" src="g45-2.mp3"></audio><script>const T=[[1,0.4,3.28],[2,6.16,10.59],[3,15.02,19.33],[4,23.64,27.72]];
+<audio id="a" preload="metadata" src="g45-2.mp3"></audio><script>const T=[[1,0.4,3.25],[2,6.1,10.5],[3,14.9,19.17],[4,23.44,27.59]];
 const a=document.getElementById('a'),$=i=>document.getElementById(i),E=[...document.querySelectorAll('[data-i]')],by={};E.forEach(e=>by[e.dataset.i]=e);
 let c=0,one=false,gap=true,slow=false,last=null;
 const at=t=>{let l=0,h=T.length-1;while(l<h){const m=l+h+1>>1;t>=T[m][1]-.03?l=m:h=m-1}return l};

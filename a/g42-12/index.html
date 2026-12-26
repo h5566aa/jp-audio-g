@@ -13,7 +13,7 @@ details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:
 <ul><li data-i="1" class="n"><div><p lang="ja">みたいだ、みたいな、みたいに</p></div></li><li data-i="2" class="n w"><div><p lang="ja">まるで……ようだ</p></div></li><li data-i="3" class="n w"><div><p lang="ja">かのようだ</p></div></li><li data-i="4" class="n w mute"><div><p lang="ja">んばかり</p></div></li><li data-i="5" class="n w"><div><p lang="ja">も<ruby>同然<rt>どうぜん</rt></ruby></p></div></li><li data-i="6" class="n w"><div><p lang="ja">ごとき</p></div></li><li data-i="7" class="n w"><div><p lang="ja">というか</p></div></li></ul>
 <small>合成語音：AivisSpeech morioki　g42-12</small>
 <div class="bar"><div><input id="r" type="range" min="0" max="1000" value="0" aria-label="播放位置"><div class="k"><button id="b">上一句</button><button id="p">播放</button><button id="o" aria-pressed="false">重複這句</button><button id="x" aria-pressed="false">慢速 0.8</button></div></div></div>
-<audio id="a" preload="metadata" src="g42-12.mp3"></audio><script>const T=[[1,0.4,2.63],[2,4.86,6.3],[3,7.74,8.7],[5,9.7,10.5],[6,11.5,12.3],[7,13.3,14.13]];
+<audio id="a" preload="metadata" src="g42-12.mp3"></audio><script>const T=[[1,0.4,2.72],[2,5.04,6.47],[3,7.9,8.81],[5,9.81,10.57],[6,11.57,12.31],[7,13.31,14.13]];
 const a=document.getElementById('a'),$=i=>document.getElementById(i),E=[...document.querySelectorAll('[data-i]')],by={};E.forEach(e=>by[e.dataset.i]=e);
 let c=0,one=false,gap=true,slow=false,last=null;
 const at=t=>{let l=0,h=T.length-1;while(l<h){const m=l+h+1>>1;t>=T[m][1]-.03?l=m:h=m-1}return l};
